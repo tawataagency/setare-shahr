@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#E7EAEE"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="140" y1="115" x2="260" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE7EE" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <ellipse cx="200" cy="348" rx="68" ry="12" fill="#C7CFD8" opacity="0.55"/>
+  <!-- Micellar water clear bottle -->
+  <rect x="142" y="120" width="116" height="218" rx="26" fill="url(#bottle)" stroke="#C8D5DF" stroke-width="2"/>
+  <!-- Water liquid tint -->
+  <rect x="148" y="158" width="104" height="174" rx="20" fill="#E8F3F8" opacity="0.72"/>
+  <circle cx="170" cy="296" r="5" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="222" cy="278" r="3.5" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="185" cy="184" r="4" fill="#FFFFFF" opacity="0.75"/>
+  <!-- Minimalist white label -->
+  <rect x="158" y="194" width="84" height="86" rx="10" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="200" cy="220" r="10" fill="#F2D7DF"/>
+  <line x1="174" y1="244" x2="226" y2="244" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="182" y1="258" x2="218" y2="258" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+  <!-- Cap -->
+  <rect x="174" y="76" width="52" height="46" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="180" y="66" width="40" height="12" rx="4" fill="#E2E8F0"/>
+</svg>

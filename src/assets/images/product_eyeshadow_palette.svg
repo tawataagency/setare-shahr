@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F5F2"/>
+      <stop offset="100%" stop-color="#EFE9E3"/>
+    </linearGradient>
+    <linearGradient id="caseShell" x1="75" y1="80" x2="325" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D2630"/>
+      <stop offset="100%" stop-color="#19151C"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <ellipse cx="200" cy="346" rx="126" ry="13" fill="#CFC4B8" opacity="0.5"/>
+  <!-- Outer compact case -->
+  <rect x="82" y="76" width="236" height="252" rx="22" fill="url(#caseShell)"/>
+  <rect x="92" y="86" width="216" height="232" rx="16" fill="#FAF6F2"/>
+  <!-- Gold inner frame -->
+  <rect x="92" y="86" width="216" height="232" rx="16" stroke="#C89E4C" stroke-width="2"/>
+  <!-- 9 Eyeshadow Pans (authentic rose, champagne, bronze & taupe shades) -->
+  <rect x="112" y="106" width="52" height="52" rx="8" fill="#F2DFD3"/>
+  <rect x="174" y="106" width="52" height="52" rx="8" fill="#E3B9A6"/>
+  <rect x="236" y="106" width="52" height="52" rx="8" fill="#D59B82"/>
+
+  <rect x="112" y="176" width="52" height="52" rx="8" fill="#C98A7B"/>
+  <rect x="174" y="176" width="52" height="52" rx="8" fill="#E6C79C"/>
+  <rect x="236" y="176" width="52" height="52" rx="8" fill="#A86D5F"/>
+
+  <rect x="112" y="246" width="52" height="52" rx="8" fill="#8C5954"/>
+  <rect x="174" y="246" width="52" height="52" rx="8" fill="#B58468"/>
+  <rect x="236" y="246" width="52" height="52" rx="8" fill="#5D3D3E"/>
+
+  <!-- Subtle shimmer highlight on metallic pans -->
+  <circle cx="192" cy="192" r="5" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="206" cy="204" r="2.5" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="128" cy="122" r="4" fill="#FFFFFF" opacity="0.35"/>
+</svg>

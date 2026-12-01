@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F4F2"/>
+      <stop offset="100%" stop-color="#EAE5E0"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="120" y1="100" x2="175" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27242A"/>
+      <stop offset="50%" stop-color="#171519"/>
+      <stop offset="100%" stop-color="#2A262E"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B98E3E"/>
+      <stop offset="50%" stop-color="#E7CA8A"/>
+      <stop offset="100%" stop-color="#A87E31"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <ellipse cx="200" cy="346" rx="108" ry="12" fill="#CDC4BB" opacity="0.5"/>
+  <!-- Mascara Tube (Left) -->
+  <rect x="122" y="138" width="54" height="194" rx="10" fill="url(#tube)"/>
+  <rect x="130" y="148" width="8" height="174" rx="4" fill="#FFFFFF" opacity="0.14"/>
+  <rect x="128" y="122" width="42" height="18" rx="3" fill="url(#brass)"/>
+  <rect x="136" y="110" width="26" height="12" rx="2" fill="#322D36"/>
+  <!-- Mascara Wand (Right) -->
+  <rect x="228" y="72" width="44" height="92" rx="10" fill="url(#tube)"/>
+  <rect x="234" y="80" width="7" height="76" rx="3.5" fill="#FFFFFF" opacity="0.14"/>
+  <rect x="232" y="162" width="36" height="10" rx="2" fill="url(#brass)"/>
+  <rect x="247" y="172" width="6" height="90" fill="#46414B"/>
+  <!-- Bristle Brush Tip -->
+  <ellipse cx="250" cy="296" rx="13" ry="36" fill="#1C191F"/>
+  <line x1="238" y1="274" x2="262" y2="274" stroke="#3E3943" stroke-width="3" stroke-linecap="round"/>
+  <line x1="236" y1="285" x2="264" y2="285" stroke="#3E3943" stroke-width="3" stroke-linecap="round"/>
+  <line x1="235" y1="296" x2="265" y2="296" stroke="#3E3943" stroke-width="3" stroke-linecap="round"/>
+  <line x1="236" y1="307" x2="264" y2="307" stroke="#3E3943" stroke-width="3" stroke-linecap="round"/>
+  <line x1="238" y1="318" x2="262" y2="318" stroke="#3E3943" stroke-width="3" stroke-linecap="round"/>
+</svg>

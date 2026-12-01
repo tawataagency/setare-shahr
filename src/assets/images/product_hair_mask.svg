@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="100%" stop-color="#ECE7DE"/>
+    </linearGradient>
+    <linearGradient id="jarBody" x1="100" y1="150" x2="300" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFEAE1"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="100" y1="90" x2="300" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7B26B"/>
+      <stop offset="50%" stop-color="#C19444"/>
+      <stop offset="100%" stop-color="#A67A30"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <ellipse cx="200" cy="342" rx="96" ry="13" fill="#CCC3B7" opacity="0.55"/>
+  <!-- Hair mask jar -->
+  <rect x="108" y="152" width="184" height="178" rx="26" fill="url(#jarBody)" stroke="#DDD5C7" stroke-width="2"/>
+  <!-- Label band -->
+  <rect x="109" y="196" width="182" height="88" fill="#FBF9F5"/>
+  <line x1="109" y1="196" x2="291" y2="196" stroke="#D4B574" stroke-width="2"/>
+  <line x1="109" y1="284" x2="291" y2="284" stroke="#D4B574" stroke-width="2"/>
+  <circle cx="200" cy="224" r="10" fill="#D4B574" opacity="0.45"/>
+  <line x1="156" y1="248" x2="244" y2="248" stroke="#8C7760" stroke-width="3" stroke-linecap="round"/>
+  <line x1="172" y1="264" x2="228" y2="264" stroke="#BCAE9E" stroke-width="2" stroke-linecap="round"/>
+  <!-- Metallic gold lid -->
+  <rect x="102" y="102" width="196" height="54" rx="16" fill="url(#lid)"/>
+  <rect x="118" y="112" width="164" height="10" rx="5" fill="#FFFFFF" opacity="0.22"/>
+</svg>

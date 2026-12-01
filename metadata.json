@@ -1,0 +1,8 @@
+{
+  "name": "ستاره شهر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ستاره شهر — ملزومات ارایشی»",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
